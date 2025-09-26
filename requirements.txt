@@ -1,0 +1,7 @@
+streamlit
+sounddevice
+wavio
+pandas
+speechrecognition
+numpy
+requests
